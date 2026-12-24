@@ -1,5 +1,5 @@
 {:paths ["src" "resources"]
- :deps {org.clojure/clojure {:mvn/version "1.12.6"}
+ :deps {org.clojure/clojure {:mvn/version "1.12.8"}
 
         ;; hive-dsl — Result monad (r/ok, r/err, r/bind, r/let-ok, r/try-effect).
         ;; CPPB threads Results through promoters via r/bind; Result is the only
